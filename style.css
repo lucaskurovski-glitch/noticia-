@@ -1,0 +1,76 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+article {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 2.2em;
+    color: #d9534f;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.4em;
+    color: #555;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+figure {
+    margin: 0 0 30px 0;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 4px;
+    height: auto;
+}
+
+figcaption {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 5px;
+}
+
+#botao-compartilhar {
+    display: block;
+    width: 100%;
+    background-color: #0275d8;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.2em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#botao-compartilhar:hover {
+    background-color: #025aa5;
+}
+
+#aviso {
+    margin-top: 15px;
+    text-align: center;
+    font-style: italic;
+    color: #d9534f;
+}
